@@ -1,0 +1,227 @@
+[
+  {
+    "month": "2023-01",
+    "url": "https://www.smogon.com/stats/2023-01/gen9ou-0.txt",
+    "sha256": "acc7ab9e6df0d22c9f0548eba5baf0de0a407c77842b63619b602f4b13e020ba"
+  },
+  {
+    "month": "2023-02",
+    "url": "https://www.smogon.com/stats/2023-02/gen9ou-0.txt",
+    "sha256": "f44bcede537fc874b0f372f0185c53db9523e623e55a34e7a0f807f136e4f9a5"
+  },
+  {
+    "month": "2023-03",
+    "url": "https://www.smogon.com/stats/2023-03/gen9ou-0.txt",
+    "sha256": "524587ede380bd1ee8c4c1d1e5d8160a365e1e788f9c1c2fb92e170c6283197e"
+  },
+  {
+    "month": "2023-04",
+    "url": "https://www.smogon.com/stats/2023-04/gen9ou-0.txt",
+    "sha256": "9a814bee645609324b268b410fc3b7e34d990dee95c360741eec5e15f157eab0"
+  },
+  {
+    "month": "2023-05",
+    "url": "https://www.smogon.com/stats/2023-05/gen9ou-0.txt",
+    "sha256": "f27078da8dfdd7659b2eb635efcc162a8c2235d0879b42a3d3664eb63c2eb72f"
+  },
+  {
+    "month": "2023-06",
+    "url": "https://www.smogon.com/stats/2023-06/gen9ou-0.txt",
+    "sha256": "3b3b3ff4c4731b2a124a9a9a644760e56f7057e5454d96cb0b3cba86538f400a"
+  },
+  {
+    "month": "2023-07",
+    "url": "https://www.smogon.com/stats/2023-07/gen9ou-0.txt",
+    "sha256": "f53f99cdb752609ea98a3a32e2f602c3d3504a775002d0dfd59fecaed941ef26"
+  },
+  {
+    "month": "2023-08",
+    "url": "https://www.smogon.com/stats/2023-08/gen9ou-0.txt",
+    "sha256": "c36428f2f35223e4513261fa7360270ef11a045a5b31645a210dc16b993126b9"
+  },
+  {
+    "month": "2023-09",
+    "url": "https://www.smogon.com/stats/2023-09/gen9ou-0.txt",
+    "sha256": "5b77a54f64cb4bc4993705413aa3e10704e2ffbceb6ae647aaf74bacc8dc93ab"
+  },
+  {
+    "month": "2023-10",
+    "url": "https://www.smogon.com/stats/2023-10/gen9ou-0.txt",
+    "sha256": "cd04f26485dce33d5e0ccc5bbc0be8ee7bf76a591c92c70373512fdf3996221b"
+  },
+  {
+    "month": "2023-11",
+    "url": "https://www.smogon.com/stats/2023-11/gen9ou-0.txt",
+    "sha256": "f239179c7a2119ddab759dcab8ef8ab17c2d8d1fd770d79ff292bd258ac9761c"
+  },
+  {
+    "month": "2023-12",
+    "url": "https://www.smogon.com/stats/2023-12/gen9ou-0.txt",
+    "sha256": "ca7e29209c6a0d28571bfbef0f79e0e25f540cf288fff93f2878c275bac0c7cf"
+  },
+  {
+    "month": "2024-01",
+    "url": "https://www.smogon.com/stats/2024-01/gen9ou-0.txt",
+    "sha256": "1d441e5e137b1062e9662c514513ab53431f32108f51b570f4a2124fb25926c6"
+  },
+  {
+    "month": "2024-02",
+    "url": "https://www.smogon.com/stats/2024-02/gen9ou-0.txt",
+    "sha256": "715825be705c37e8808c013987c885bf192e6104cb7d79e62e476c926572aff0"
+  },
+  {
+    "month": "2024-03",
+    "url": "https://www.smogon.com/stats/2024-03/gen9ou-0.txt",
+    "sha256": "c235f71ee561ca8496bab8d7f0574f8af741818d511d476b11119ce534d6d2b7"
+  },
+  {
+    "month": "2024-04",
+    "url": "https://www.smogon.com/stats/2024-04/gen9ou-0.txt",
+    "sha256": "8d1dc20d64cb8b54b0a270ecbd10b535df324e7856e66e421d545ed2f4f2b244"
+  },
+  {
+    "month": "2024-05",
+    "url": "https://www.smogon.com/stats/2024-05/gen9ou-0.txt",
+    "sha256": "3bc15c2e7d1ddf737ce404793079a0d6d90c6f68135e73b0876155d69a213cbc"
+  },
+  {
+    "month": "2024-06",
+    "url": "https://www.smogon.com/stats/2024-06/gen9ou-0.txt",
+    "sha256": "229e16f942237e481f55bd6b14f4e3e606c6f1a684c5c49f136e476939567d3c"
+  },
+  {
+    "month": "2024-07",
+    "url": "https://www.smogon.com/stats/2024-07/gen9ou-0.txt",
+    "sha256": "1168a2621e171908a95e466a6b66c70f3f0c98ad06f3a0c849fa6be3fec2a598"
+  },
+  {
+    "month": "2024-08",
+    "url": "https://www.smogon.com/stats/2024-08/gen9ou-0.txt",
+    "sha256": "450243e17618c3abeffc971f0fcaf0d78cea034a10e3954b55a620a3f70d4637"
+  },
+  {
+    "month": "2024-09",
+    "url": "https://www.smogon.com/stats/2024-09/gen9ou-0.txt",
+    "sha256": "ee1fec950aee70f85f0beef6a67e2ecacee3f30adfbde04b18c75aafe029d942"
+  },
+  {
+    "month": "2024-10",
+    "url": "https://www.smogon.com/stats/2024-10/gen9ou-0.txt",
+    "sha256": "3baba6d0946b33def9b179607267d1ad8728439a52d8ac41a9e28c1a48dc9ddd"
+  },
+  {
+    "month": "2024-11",
+    "url": "https://www.smogon.com/stats/2024-11/gen9ou-0.txt",
+    "sha256": "908f527a062934a9fd88c91a2377b1b5e4f1023aba27f98388f60ebcd3f9998e"
+  },
+  {
+    "month": "2024-12",
+    "url": "https://www.smogon.com/stats/2024-12/gen9ou-0.txt",
+    "sha256": "7d1b879e50e3048260c9167c7485cf92acf45729cd503cf7f12916c0d8f6ffec"
+  },
+  {
+    "month": "2025-01",
+    "url": "https://www.smogon.com/stats/2025-01/gen9ou-0.txt",
+    "sha256": "8367814d08fdd1150102485d373a59176ff0b9b45f46d0049487a5da936be6a4"
+  },
+  {
+    "month": "2025-02",
+    "url": "https://www.smogon.com/stats/2025-02/gen9ou-0.txt",
+    "sha256": "07f282915184928d62c52c96c5a62dbc994d53a8f3339bf10951bec707b8c480"
+  },
+  {
+    "month": "2025-03",
+    "url": "https://www.smogon.com/stats/2025-03/gen9ou-0.txt",
+    "sha256": "d781b8524dcdd59095a87810d0ebf6c3e98e43699d6f142a7aa2ebd955dff6dd"
+  },
+  {
+    "month": "2025-04",
+    "url": "https://www.smogon.com/stats/2025-04/gen9ou-0.txt",
+    "sha256": "e4b9f2ea489e21839cd43bb2f145f9675a7e6f3c73e79a6b304815255890a594"
+  },
+  {
+    "month": "2025-05",
+    "url": "https://www.smogon.com/stats/2025-05/gen9ou-0.txt",
+    "sha256": "a5f6bb8d7cc01f5c72fdfb1ee3614c08154dd75fa5dddeb6f26905feb1757a7d"
+  },
+  {
+    "month": "2025-06",
+    "url": "https://www.smogon.com/stats/2025-06/gen9ou-0.txt",
+    "sha256": "2cb2e315f17ad57296abb6d1ca0b6028bfbd8402b1546af01c4673fb75bc73a3"
+  },
+  {
+    "month": "2025-07",
+    "url": "https://www.smogon.com/stats/2025-07/gen9ou-0.txt",
+    "sha256": "6203da8f79128d48404c2ae2ed7a53e2bfaa3d86a5217148d355b447d549bed5"
+  },
+  {
+    "month": "2025-08",
+    "url": "https://www.smogon.com/stats/2025-08/gen9ou-0.txt",
+    "sha256": "4f3c7562dccd08fc874514965ee06e96341eaaff0ca2c833411d6b7b82e7a0f9"
+  },
+  {
+    "month": "2025-09",
+    "url": "https://www.smogon.com/stats/2025-09/gen9ou-0.txt",
+    "sha256": "8508dedad2d41f6339fd84eb947021d5e36104f9582fa0bd84255235d268c6a6"
+  },
+  {
+    "month": "2025-10",
+    "url": "https://www.smogon.com/stats/2025-10/gen9ou-0.txt",
+    "sha256": "f3a18c244a115cd5d5f63cb86fdd719c4300c5b3ab1e741fc807bcd0b11787d0"
+  },
+  {
+    "month": "2025-11",
+    "url": "https://www.smogon.com/stats/2025-11/gen9ou-0.txt",
+    "sha256": "789202799a9e4c310a3f33c82cdb40ac1ae2e117d06b123c0195fa40018ea94b"
+  },
+  {
+    "month": "2025-12",
+    "url": "https://www.smogon.com/stats/2025-12/gen9ou-0.txt",
+    "sha256": "59f48c71a2340f483584c7f87c55549242c662319ebf3b4f4e48df06b9205449"
+  },
+  {
+    "month": "2026-01",
+    "url": "https://www.smogon.com/stats/2026-01/gen9ou-0.txt",
+    "sha256": "49b4b4cd25835fca2ad7be7bf976050dbbf362450bfbd3ca17aa8cbe7e18e99d"
+  },
+  {
+    "month": "2026-02",
+    "url": "https://www.smogon.com/stats/2026-02/gen9ou-0.txt",
+    "sha256": "13a9047b19b8fc06b7c1164446db3c937f92a663921e2022a03c99ceb7e09e8f"
+  },
+  {
+    "month": "2026-03",
+    "url": "https://www.smogon.com/stats/2026-03/gen9ou-0.txt",
+    "sha256": "c1f8b7b1c7d40f9058a627310b161404fad28e7d342046d7103913d64296535b"
+  },
+  {
+    "month": "2026-04",
+    "url": "https://www.smogon.com/stats/2026-04/gen9ou-0.txt",
+    "sha256": "bca50beeddaa5565f6bea40cd6f1ea98718b5762abfce3031227c0e2cbd37a00"
+  },
+  {
+    "month": "2026-05",
+    "url": "https://www.smogon.com/stats/2026-05/gen9ou-0.txt",
+    "sha256": "cb07df96dac0efe1aaf502079979949eca5c9b0555043761eee816af7d7d1ba1"
+  },
+  {
+    "month": "2026-06",
+    "url": "https://www.smogon.com/stats/2026-06/gen9ou-0.txt",
+    "sha256": "c1e1814d548bb428b4e8305f4ab11675d535c411f0ae53182b2990ef6fb1b2f1"
+  },
+  {
+    "month": "2026-07",
+    "url": "https://www.smogon.com/stats/2026-07/gen9ou-0.txt",
+    "sha256": "38760fc7c05d9b25e26f0ef5f9215f2f929f8a892bbfa8977226383f71b9342f"
+  },
+  {
+    "month": "2026-08",
+    "url": "https://www.smogon.com/stats/2026-08/gen9ou-0.txt",
+    "sha256": "5d2d596e9775fae83b0b823372f7489924c5989d5723ddfc8af45292d4ad5e75"
+  },
+  {
+    "month": "2026-09",
+    "url": "https://www.smogon.com/stats/2026-09/gen9ou-0.txt",
+    "sha256": "bef0ec921570df3b0d4596e417091379d5d4d5dd55967cc114f336ff315c17ff"
+  }
+]

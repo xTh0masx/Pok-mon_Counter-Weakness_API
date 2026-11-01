@@ -1,0 +1,27 @@
+{
+  "source_months": 45,
+  "source_rows": 31338,
+  "all_pokemon_count": 780,
+  "all_prepared_rows": 28577,
+  "azure_pokemon_count": 707,
+  "excluded_from_upload_count": 73,
+  "train_rows": 25848,
+  "test_rows": 704,
+  "final_rows": 26552,
+  "train_period": [
+    "2023-04-01",
+    "2026-08-01"
+  ],
+  "test_period": [
+    "2026-09-01"
+  ],
+  "checks": [
+    "all reported Pokemon retained in source observations",
+    "no missing values or imputed zeros",
+    "unique month/Pokemon keys",
+    "chronological partition",
+    "lag features computed exclusively from earlier months",
+    "usage matches raw_count / (2 * battles) within rounding tolerance"
+  ],
+  "persistence_baseline_test_mae": 0.072796
+}

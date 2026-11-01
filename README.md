@@ -6,6 +6,8 @@ Empfehlungen beruhen auf Typen und Basiswerten, nicht auf einer Kampfsimulation.
 
 ## Dokumentation
 
+- [Aktuelles Azure-ML-Projekt: Pokémon-Nutzungsprognose](datasets/pokemon_usage/README.md):
+  monatliche Zeitreihen, CSV-Datensätze und Azure-Einstellungen.
 - [Lokaler Betrieb und Fehlerhilfe](docs/LOCAL_USAGE.md): Startdatei, Bedienung,
   Beenden, Portwahl und Browser-Cache bereinigen.
 - [Projektstand und Nachweise](docs/PROJECT_STATUS.md): Architektur,
@@ -14,6 +16,18 @@ Empfehlungen beruhen auf Typen und Basiswerten, nicht auf einer Kampfsimulation.
 
 Stand 29.09.2026: Die lokale Oberfläche funktioniert und wurde vom Benutzer
 bestätigt. Standardadresse ist **http://127.0.0.1:8765/**.
+
+## Azure ML: aktueller Einstieg (27.10.2026)
+
+Für die Zeitreihenaufgabe zuerst `datasets/pokemon_usage/pokemon_usage_train.csv`
+als Trainingsdaten und separat `datasets/pokemon_usage/pokemon_usage_test.csv`
+als Testdaten hochladen. Nicht den gesamten Ordner oder das ZIP importieren.
+
+Aufgabe: **Forecasting**, Zielspalte **usage_pct**, Zeitspalte **month**,
+Zeitreihen-ID **pokemon**, Frequenz **monatlich**, Horizont **1 Monat**.
+Die [Schritt-für-Schritt-Anleitung](datasets/pokemon_usage/README.md#1-zugang-und-workspace)
+führt durch Upload, Datentypen, Validierung, Compute, Training und Endpoint-Test.
+Die Datensätze früherer Ideen wurden entfernt. Azure-Training steht noch aus.
 
 ## Implementierter Stand
 
