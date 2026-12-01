@@ -11,3 +11,6 @@ htmlcov/
 .idea/
 .vscode/
 *.log
+tmp/
+reports/
+output/

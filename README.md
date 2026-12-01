@@ -314,3 +314,4 @@ legt keinen Cloud-Dienst an. Cloud-Kaltstarts separat messen.
 - [PokéAPI-Dokumentation](https://pokeapi.co/docs/v2)
 - [HTTPX-Transports für Tests](https://www.python-httpx.org/advanced/transports/)
 - [Render-Blueprint-Spezifikation](https://render.com/docs/blueprint-spec)
+- [CI/CD und Sicherheitsprüfungen](docs/CICD.md): GitHub Actions, Render und Abgabenachweise.

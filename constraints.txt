@@ -1,0 +1,5 @@
+# Security fixes verified by pip-audit on 2026-12-01.
+# Applied to transitive dependencies when they are required, not installed by themselves.
+certifi==2026.10.18
+filelock==4.2.1
+msgpack==1.2.3
