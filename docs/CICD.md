@@ -43,7 +43,8 @@ Render-Service-Einstellungen werden nicht allein durch YAML-Dateien aktiviert.
 
 Lokal am 01.12.2026: 55 API-Tests bestanden. Ein erster Audit-Lauf meldete
 Schwachstellen in certifi, filelock und msgpack. Die reparierten Versionen sind
-in `constraints.txt` festgehalten; ein erneuter Audit-Lauf ist Teil der Abnahme.
+in `constraints.txt` festgehalten. Der erneute Audit-Lauf meldete keine bekannten
+Schwachstellen; `pip check` sowie 55 Tests bestanden danach erneut.
 Die Constraints sind kein vollständiges transitives Lockfile. `pip-audit`
 erkennt bekannte veröffentlichte Schwachstellen, keine beliebigen Schadpakete
 oder Prompt-Injection. Abhängigkeitsscans ersetzen keine Codeprüfung.
@@ -52,6 +53,12 @@ Die Datenprüfung liest 45 Quellhashes und 31.338 Rohbeobachtungen. Sie vergleic
 25.848 Trainings- und 704 Testzeilen mit den vergangenen Monatswerten. Ein Hash
 belegt Integrität gegenüber dem gespeicherten Manifest, nicht die Vertrauens-
 würdigkeit des ursprünglichen Herausgebers.
+
+Veröffentlichter Commit: `1e96e87456d66dfa008216a04b12bb4b02ddc730`.
+GitHub-Nachweis: [CI-Lauf 46597767612](https://github.com/xTh0masx/Pok-mon_Counter-Weakness_API/actions/runs/46597767612),
+alle drei Jobs `test`, `audit` und `dataset` erfolgreich. Render-CD und der
+Cloud-Smoke-Test sind noch nicht nachgewiesen: Dashboard-Anmeldung und öffentliche
+Service-URL fehlen in der verfügbaren Sitzung. Die Browser-Prüfung endete am Login.
 
 Für die Abgabe: Actions-Run-URL, Commit-ID, Render-Deploy-ID, öffentliche URL und
 Screenvideos dokumentieren. Den SHA-256-Hash erst nach Erstellung des endgültigen

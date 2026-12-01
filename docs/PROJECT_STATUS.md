@@ -1,8 +1,14 @@
 # Projektstand und technische Nachweise
 
-Stand: 29.09.2026. Lokaler MVP mit Browser-Oberfläche; vom Benutzer als
-funktionierend bestätigt. GitHub-CI-Ergebnis und öffentliche Render-URL
-sind noch nicht nachgewiesen.
+Aktualisierung 01.12.2026: Lokaler MVP bestätigt. 55 Tests und pip check bestanden;
+nach Korrektur dreier Abhängigkeiten meldet pip-audit keine bekannten Schwachstellen.
+GitHub-CI mit Tests, Audit und Datenprüfung ist für Commit `1e96e87` erfolgreich:
+[Run 46597767612](https://github.com/xTh0masx/Pok-mon_Counter-Weakness_API/actions/runs/46597767612).
+Render-Service-ID liegt vor; öffentliche URL, CD-Einstellung und Live-Test sind
+weiter offen. Details: [CI/CD](CICD.md).
+
+Die folgenden Abschnitte dokumentieren den historischen Stand vom 29.09.2026;
+die Aussagen zu damals fehlender Online-CI werden durch obigen Nachweis ergänzt.
 
 ## Architektur
 
