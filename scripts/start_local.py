@@ -34,10 +34,12 @@ def dependencies_ready():
     )
     expected = {}
     for line in REQUIREMENTS.read_text().splitlines():
-        line = line.strip()
-        if line and not line.startswith("#"):
-            name, version = line.split("==", 1)
-            expected[name.split("[")[0]] = version
+        line = line.split("#", 1)[0].strip()
+        # Skip pip options such as "-c constraints.txt"; only pinned packages are checked.
+        if not line or line.startswith("-") or "==" not in line:
+            continue
+        name, version = line.split("==", 1)
+        expected[name.split("[")[0].strip()] = version.strip()
     return subprocess.run([str(PYTHON), "-c", code, json.dumps(expected)],
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
 
