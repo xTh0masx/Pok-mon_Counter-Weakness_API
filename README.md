@@ -315,3 +315,5 @@ legt keinen Cloud-Dienst an. Cloud-Kaltstarts separat messen.
 - [HTTPX-Transports für Tests](https://www.python-httpx.org/advanced/transports/)
 - [Render-Blueprint-Spezifikation](https://render.com/docs/blueprint-spec)
 - [CI/CD und Sicherheitsprüfungen](docs/CICD.md): GitHub Actions, Render und Abgabenachweise.
+- [Projektaufgabe 3.1 – Supply Chain](docs/SUPPLY_CHAIN.md): Prüfungen durchführen, Nachweise zeigen und den finalen ZIP-Hash erstellen.
+- [Projektaufgabe 3.2 – Guardrails](docs/GUARDRAILS.md): Kurszugang, E-Mail-Regel, Jan.AI und Testnachweise.

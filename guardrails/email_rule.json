@@ -1,0 +1,8 @@
+{
+  "name": "EMAIL",
+  "pattern": "\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b",
+  "action": "redact",
+  "ignore_case": true,
+  "enabled": true,
+  "replacement": "[EMAIL]"
+}
